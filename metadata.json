@@ -1,0 +1,6 @@
+{
+  "name": "Mughal's Ultra AI",
+  "description": "Premium cinematic workspace, featuring advanced Text-to-Video, Frame-to-Video, Image Generation, ChatGPT Pro chatbot, AI Soundtracks, Vocal singing voice clones, and lyric songwriting.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
